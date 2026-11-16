@@ -34,7 +34,9 @@ def collect_files():
     base = json.loads((ROOT/'site-config.json').read_bytes())['baseUrl']
     if not base:
         raise ValueError('Set the production HTTPS domain with prepare_seo.py first.')
-    files = {p.name for p in ROOT.glob('*.html')} | {'robots.txt','sitemap.xml','.htaccess'}
+    # Root-level verification files (for example, the IndexNow key) must be
+    # included in the public build alongside the standard crawler files.
+    files = {p.name for p in ROOT.glob('*.html')} | {p.name for p in ROOT.glob('*.txt')} | {'sitemap.xml','.htaccess'}
     queue = list(files)
     def add(value, parent=''):
         if not value:

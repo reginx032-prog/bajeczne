@@ -1,6 +1,7 @@
 {
   "files": [
     ".htaccess",
+    "72c88980-3bf8-412f-8fe3-9df7afa1c9fb.txt",
     "assets/favicon-bajeczne-urwisy-180.png",
     "assets/favicon-bajeczne-urwisy-48.png",
     "assets/favicon-bajeczne-urwisy.ico",
@@ -1545,8 +1546,8 @@
     "wiedza-zdrowie.html",
     "wiedza-zywienie.html"
   ],
-  "fileCount": 1544,
-  "bytes": 179792584,
-  "textBytes": 1393038,
-  "textGzipBytes": 278313
+  "fileCount": 1545,
+  "bytes": 179792621,
+  "textBytes": 1393075,
+  "textGzipBytes": 278370
 }
