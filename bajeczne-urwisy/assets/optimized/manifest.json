@@ -1,4 +1,74 @@
 {
+  "assets/opinie/benio.jpg": {
+    "originalBytes": 174296,
+    "variants": [
+      {
+        "src": "assets/optimized/benio-473dcb00e47c-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 33826
+      },
+      {
+        "src": "assets/optimized/benio-473dcb00e47c-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 90736
+      },
+      {
+        "src": "assets/optimized/benio-473dcb00e47c-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 108016
+      },
+      {
+        "src": "assets/optimized/benio-473dcb00e47c-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 190676
+      },
+      {
+        "src": "assets/optimized/benio-473dcb00e47c-1242.webp",
+        "width": 1242,
+        "height": 1656,
+        "bytes": 193648
+      }
+    ]
+  },
+  "assets/opinie/dyzio.jpg": {
+    "originalBytes": 349937,
+    "variants": [
+      {
+        "src": "assets/optimized/dyzio-9d647e331cd5-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 56850
+      },
+      {
+        "src": "assets/optimized/dyzio-9d647e331cd5-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 136012
+      },
+      {
+        "src": "assets/optimized/dyzio-9d647e331cd5-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 169064
+      },
+      {
+        "src": "assets/optimized/dyzio-9d647e331cd5-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 301118
+      },
+      {
+        "src": "assets/optimized/dyzio-9d647e331cd5-1536.webp",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 382730
+      }
+    ]
+  },
   "assets/opinie/op-11.jpg": {
     "originalBytes": 174296,
     "variants": [
@@ -255,35 +325,6 @@
       }
     ]
   },
-  "assets/photos/43049781_514831288980252_1476606341865799680_n.jpg": {
-    "originalBytes": 266046,
-    "variants": [
-      {
-        "src": "assets/optimized/43049781-514831288980252-1476606341865799680-n-08f518c08952-400.webp",
-        "width": 400,
-        "height": 300,
-        "bytes": 24430
-      },
-      {
-        "src": "assets/optimized/43049781-514831288980252-1476606341865799680-n-08f518c08952-800.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 63666
-      },
-      {
-        "src": "assets/optimized/43049781-514831288980252-1476606341865799680-n-08f518c08952-1200.webp",
-        "width": 1200,
-        "height": 900,
-        "bytes": 119060
-      },
-      {
-        "src": "assets/optimized/43049781-514831288980252-1476606341865799680-n-08f518c08952-1600.webp",
-        "width": 1600,
-        "height": 1200,
-        "bytes": 187376
-      }
-    ]
-  },
   "assets/photos/43104932_514831618980219_2641463796811431936_n.jpg": {
     "originalBytes": 247610,
     "variants": [
@@ -316,35 +357,6 @@
         "width": 1600,
         "height": 1200,
         "bytes": 166218
-      }
-    ]
-  },
-  "assets/photos/43141148_514831662313548_5671521120575029248_n.jpg": {
-    "originalBytes": 319444,
-    "variants": [
-      {
-        "src": "assets/optimized/43141148-514831662313548-5671521120575029248-n-afa518055c31-400.webp",
-        "width": 400,
-        "height": 300,
-        "bytes": 30630
-      },
-      {
-        "src": "assets/optimized/43141148-514831662313548-5671521120575029248-n-afa518055c31-800.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 87184
-      },
-      {
-        "src": "assets/optimized/43141148-514831662313548-5671521120575029248-n-afa518055c31-1200.webp",
-        "width": 1200,
-        "height": 900,
-        "bytes": 153450
-      },
-      {
-        "src": "assets/optimized/43141148-514831662313548-5671521120575029248-n-afa518055c31-1600.webp",
-        "width": 1600,
-        "height": 1200,
-        "bytes": 233588
       }
     ]
   },
@@ -2645,35 +2657,6 @@
       }
     ]
   },
-  "assets/photos/497401915_2173071239822907_3077750472789194896_n.jpg": {
-    "originalBytes": 235695,
-    "variants": [
-      {
-        "src": "assets/optimized/497401915-2173071239822907-3077750472789194896-n-cc28448aa832-400.webp",
-        "width": 400,
-        "height": 300,
-        "bytes": 17498
-      },
-      {
-        "src": "assets/optimized/497401915-2173071239822907-3077750472789194896-n-cc28448aa832-800.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 54416
-      },
-      {
-        "src": "assets/optimized/497401915-2173071239822907-3077750472789194896-n-cc28448aa832-1200.webp",
-        "width": 1200,
-        "height": 900,
-        "bytes": 101894
-      },
-      {
-        "src": "assets/optimized/497401915-2173071239822907-3077750472789194896-n-cc28448aa832-1600.webp",
-        "width": 1600,
-        "height": 1200,
-        "bytes": 157922
-      }
-    ]
-  },
   "assets/photos/504214486_1322287089511472_3444002349246386324_n.jpg": {
     "originalBytes": 209579,
     "variants": [
@@ -3932,6 +3915,1688 @@
       }
     ]
   },
+  "assets/photos/chihuahua-2026-10-07/coddy-01.jpg": {
+    "originalBytes": 179677,
+    "variants": [
+      {
+        "src": "assets/optimized/coddy-01-39fc741bfcb4-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 27794
+      },
+      {
+        "src": "assets/optimized/coddy-01-39fc741bfcb4-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 61654
+      },
+      {
+        "src": "assets/optimized/coddy-01-39fc741bfcb4-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 98914
+      },
+      {
+        "src": "assets/optimized/coddy-01-39fc741bfcb4-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 177530
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/coddy-02.jpg": {
+    "originalBytes": 140420,
+    "variants": [
+      {
+        "src": "assets/optimized/coddy-02-51be378cb029-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 23280
+      },
+      {
+        "src": "assets/optimized/coddy-02-51be378cb029-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 47804
+      },
+      {
+        "src": "assets/optimized/coddy-02-51be378cb029-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 69730
+      },
+      {
+        "src": "assets/optimized/coddy-02-51be378cb029-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 121072
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/coddy-03.jpg": {
+    "originalBytes": 142116,
+    "variants": [
+      {
+        "src": "assets/optimized/coddy-03-c963c945be9e-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 23884
+      },
+      {
+        "src": "assets/optimized/coddy-03-c963c945be9e-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 47752
+      },
+      {
+        "src": "assets/optimized/coddy-03-c963c945be9e-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 69972
+      },
+      {
+        "src": "assets/optimized/coddy-03-c963c945be9e-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 122356
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/coddy-04.jpg": {
+    "originalBytes": 127122,
+    "variants": [
+      {
+        "src": "assets/optimized/coddy-04-9327cc3a4255-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 22596
+      },
+      {
+        "src": "assets/optimized/coddy-04-9327cc3a4255-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 41820
+      },
+      {
+        "src": "assets/optimized/coddy-04-9327cc3a4255-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 57968
+      },
+      {
+        "src": "assets/optimized/coddy-04-9327cc3a4255-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 101660
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/coddy-05.jpg": {
+    "originalBytes": 418567,
+    "variants": [
+      {
+        "src": "assets/optimized/coddy-05-18d51b9805c6-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 89990
+      },
+      {
+        "src": "assets/optimized/coddy-05-18d51b9805c6-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 180650
+      },
+      {
+        "src": "assets/optimized/coddy-05-18d51b9805c6-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 280022
+      },
+      {
+        "src": "assets/optimized/coddy-05-18d51b9805c6-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 484348
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/czarus-01.jpg": {
+    "originalBytes": 205014,
+    "variants": [
+      {
+        "src": "assets/optimized/czarus-01-748205bb99fa-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 35782
+      },
+      {
+        "src": "assets/optimized/czarus-01-748205bb99fa-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 71676
+      },
+      {
+        "src": "assets/optimized/czarus-01-748205bb99fa-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 113926
+      },
+      {
+        "src": "assets/optimized/czarus-01-748205bb99fa-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 205830
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/czarus-02.jpg": {
+    "originalBytes": 191917,
+    "variants": [
+      {
+        "src": "assets/optimized/czarus-02-5c1a7c951041-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 36980
+      },
+      {
+        "src": "assets/optimized/czarus-02-5c1a7c951041-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 68976
+      },
+      {
+        "src": "assets/optimized/czarus-02-5c1a7c951041-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 101830
+      },
+      {
+        "src": "assets/optimized/czarus-02-5c1a7c951041-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 178790
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/czarus-03.jpg": {
+    "originalBytes": 190114,
+    "variants": [
+      {
+        "src": "assets/optimized/czarus-03-a6340163b5f5-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 40162
+      },
+      {
+        "src": "assets/optimized/czarus-03-a6340163b5f5-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 70952
+      },
+      {
+        "src": "assets/optimized/czarus-03-a6340163b5f5-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 102012
+      },
+      {
+        "src": "assets/optimized/czarus-03-a6340163b5f5-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 173428
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/czarus-04.jpg": {
+    "originalBytes": 182795,
+    "variants": [
+      {
+        "src": "assets/optimized/czarus-04-da6f86b3981f-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 39718
+      },
+      {
+        "src": "assets/optimized/czarus-04-da6f86b3981f-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 68420
+      },
+      {
+        "src": "assets/optimized/czarus-04-da6f86b3981f-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 97220
+      },
+      {
+        "src": "assets/optimized/czarus-04-da6f86b3981f-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 162680
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/czarus-05.jpg": {
+    "originalBytes": 185420,
+    "variants": [
+      {
+        "src": "assets/optimized/czarus-05-27ba374521a7-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 38876
+      },
+      {
+        "src": "assets/optimized/czarus-05-27ba374521a7-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 69394
+      },
+      {
+        "src": "assets/optimized/czarus-05-27ba374521a7-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 98358
+      },
+      {
+        "src": "assets/optimized/czarus-05-27ba374521a7-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 164966
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/czarus-06.jpg": {
+    "originalBytes": 188125,
+    "variants": [
+      {
+        "src": "assets/optimized/czarus-06-8fb3fdfe761d-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 40760
+      },
+      {
+        "src": "assets/optimized/czarus-06-8fb3fdfe761d-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 73376
+      },
+      {
+        "src": "assets/optimized/czarus-06-8fb3fdfe761d-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 103332
+      },
+      {
+        "src": "assets/optimized/czarus-06-8fb3fdfe761d-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 167432
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/czarus-07.jpg": {
+    "originalBytes": 207782,
+    "variants": [
+      {
+        "src": "assets/optimized/czarus-07-0b8f4cad705b-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 42318
+      },
+      {
+        "src": "assets/optimized/czarus-07-0b8f4cad705b-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 77766
+      },
+      {
+        "src": "assets/optimized/czarus-07-0b8f4cad705b-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 114804
+      },
+      {
+        "src": "assets/optimized/czarus-07-0b8f4cad705b-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 189784
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/czarus-08.jpg": {
+    "originalBytes": 444037,
+    "variants": [
+      {
+        "src": "assets/optimized/czarus-08-29d4aadc2760-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 95342
+      },
+      {
+        "src": "assets/optimized/czarus-08-29d4aadc2760-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 191212
+      },
+      {
+        "src": "assets/optimized/czarus-08-29d4aadc2760-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 297786
+      },
+      {
+        "src": "assets/optimized/czarus-08-29d4aadc2760-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 516386
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/haczi-01.jpg": {
+    "originalBytes": 214745,
+    "variants": [
+      {
+        "src": "assets/optimized/haczi-01-361825ca0806-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 43166
+      },
+      {
+        "src": "assets/optimized/haczi-01-361825ca0806-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 88490
+      },
+      {
+        "src": "assets/optimized/haczi-01-361825ca0806-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 133330
+      },
+      {
+        "src": "assets/optimized/haczi-01-361825ca0806-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 216282
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/haczi-02.jpg": {
+    "originalBytes": 178287,
+    "variants": [
+      {
+        "src": "assets/optimized/haczi-02-ba4c32bde25d-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 34916
+      },
+      {
+        "src": "assets/optimized/haczi-02-ba4c32bde25d-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 66032
+      },
+      {
+        "src": "assets/optimized/haczi-02-ba4c32bde25d-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 98818
+      },
+      {
+        "src": "assets/optimized/haczi-02-ba4c32bde25d-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 164076
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/haczi-03.jpg": {
+    "originalBytes": 197204,
+    "variants": [
+      {
+        "src": "assets/optimized/haczi-03-1dcea0144b7e-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 38190
+      },
+      {
+        "src": "assets/optimized/haczi-03-1dcea0144b7e-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 76410
+      },
+      {
+        "src": "assets/optimized/haczi-03-1dcea0144b7e-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 115390
+      },
+      {
+        "src": "assets/optimized/haczi-03-1dcea0144b7e-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 193750
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/haczi-04.jpg": {
+    "originalBytes": 198786,
+    "variants": [
+      {
+        "src": "assets/optimized/haczi-04-8fdfda3d6b68-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 38924
+      },
+      {
+        "src": "assets/optimized/haczi-04-8fdfda3d6b68-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 78026
+      },
+      {
+        "src": "assets/optimized/haczi-04-8fdfda3d6b68-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 116938
+      },
+      {
+        "src": "assets/optimized/haczi-04-8fdfda3d6b68-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 194132
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/haczi-05.jpg": {
+    "originalBytes": 226030,
+    "variants": [
+      {
+        "src": "assets/optimized/haczi-05-ab8849597332-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 43018
+      },
+      {
+        "src": "assets/optimized/haczi-05-ab8849597332-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 94604
+      },
+      {
+        "src": "assets/optimized/haczi-05-ab8849597332-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 146332
+      },
+      {
+        "src": "assets/optimized/haczi-05-ab8849597332-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 236822
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/haczi-06.jpg": {
+    "originalBytes": 179633,
+    "variants": [
+      {
+        "src": "assets/optimized/haczi-06-57ff22749971-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 34006
+      },
+      {
+        "src": "assets/optimized/haczi-06-57ff22749971-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 66470
+      },
+      {
+        "src": "assets/optimized/haczi-06-57ff22749971-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 95368
+      },
+      {
+        "src": "assets/optimized/haczi-06-57ff22749971-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 165296
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/hana-01.jpg": {
+    "originalBytes": 194244,
+    "variants": [
+      {
+        "src": "assets/optimized/hana-01-e393632731b0-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 38856
+      },
+      {
+        "src": "assets/optimized/hana-01-e393632731b0-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 80036
+      },
+      {
+        "src": "assets/optimized/hana-01-e393632731b0-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 116750
+      },
+      {
+        "src": "assets/optimized/hana-01-e393632731b0-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 190742
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/hana-02.jpg": {
+    "originalBytes": 165999,
+    "variants": [
+      {
+        "src": "assets/optimized/hana-02-06d6f52f70bd-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 30826
+      },
+      {
+        "src": "assets/optimized/hana-02-06d6f52f70bd-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 60794
+      },
+      {
+        "src": "assets/optimized/hana-02-06d6f52f70bd-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 91980
+      },
+      {
+        "src": "assets/optimized/hana-02-06d6f52f70bd-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 153914
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/hana-03.jpg": {
+    "originalBytes": 152876,
+    "variants": [
+      {
+        "src": "assets/optimized/hana-03-91d9555e1868-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 28500
+      },
+      {
+        "src": "assets/optimized/hana-03-91d9555e1868-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 55444
+      },
+      {
+        "src": "assets/optimized/hana-03-91d9555e1868-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 82400
+      },
+      {
+        "src": "assets/optimized/hana-03-91d9555e1868-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 135814
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/hana-04.jpg": {
+    "originalBytes": 217830,
+    "variants": [
+      {
+        "src": "assets/optimized/hana-04-0e545ff8e305-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 38482
+      },
+      {
+        "src": "assets/optimized/hana-04-0e545ff8e305-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 89972
+      },
+      {
+        "src": "assets/optimized/hana-04-0e545ff8e305-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 141208
+      },
+      {
+        "src": "assets/optimized/hana-04-0e545ff8e305-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 236998
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/hana-05.jpg": {
+    "originalBytes": 127464,
+    "variants": [
+      {
+        "src": "assets/optimized/hana-05-7453e45fff3c-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 23200
+      },
+      {
+        "src": "assets/optimized/hana-05-7453e45fff3c-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 43184
+      },
+      {
+        "src": "assets/optimized/hana-05-7453e45fff3c-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 60482
+      },
+      {
+        "src": "assets/optimized/hana-05-7453e45fff3c-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 100888
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/havana-01.jpg": {
+    "originalBytes": 131728,
+    "variants": [
+      {
+        "src": "assets/optimized/havana-01-6e2f573190a3-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 22582
+      },
+      {
+        "src": "assets/optimized/havana-01-6e2f573190a3-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 43240
+      },
+      {
+        "src": "assets/optimized/havana-01-6e2f573190a3-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 63914
+      },
+      {
+        "src": "assets/optimized/havana-01-6e2f573190a3-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 110960
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/havana-02.jpg": {
+    "originalBytes": 136265,
+    "variants": [
+      {
+        "src": "assets/optimized/havana-02-99f0781ddb10-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 22306
+      },
+      {
+        "src": "assets/optimized/havana-02-99f0781ddb10-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 45260
+      },
+      {
+        "src": "assets/optimized/havana-02-99f0781ddb10-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 68158
+      },
+      {
+        "src": "assets/optimized/havana-02-99f0781ddb10-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 118066
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/havana-03.jpg": {
+    "originalBytes": 130599,
+    "variants": [
+      {
+        "src": "assets/optimized/havana-03-947ea7fcfca6-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 23164
+      },
+      {
+        "src": "assets/optimized/havana-03-947ea7fcfca6-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 41228
+      },
+      {
+        "src": "assets/optimized/havana-03-947ea7fcfca6-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 60034
+      },
+      {
+        "src": "assets/optimized/havana-03-947ea7fcfca6-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 107550
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/havana-04.jpg": {
+    "originalBytes": 140162,
+    "variants": [
+      {
+        "src": "assets/optimized/havana-04-3ecd74869ec9-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 24738
+      },
+      {
+        "src": "assets/optimized/havana-04-3ecd74869ec9-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 45434
+      },
+      {
+        "src": "assets/optimized/havana-04-3ecd74869ec9-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 66226
+      },
+      {
+        "src": "assets/optimized/havana-04-3ecd74869ec9-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 116556
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/heidi-01.jpg": {
+    "originalBytes": 177966,
+    "variants": [
+      {
+        "src": "assets/optimized/heidi-01-636b66ab9907-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 30712
+      },
+      {
+        "src": "assets/optimized/heidi-01-636b66ab9907-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 65164
+      },
+      {
+        "src": "assets/optimized/heidi-01-636b66ab9907-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 101360
+      },
+      {
+        "src": "assets/optimized/heidi-01-636b66ab9907-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 169440
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/heidi-02.jpg": {
+    "originalBytes": 165121,
+    "variants": [
+      {
+        "src": "assets/optimized/heidi-02-3b6823e891f1-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 27232
+      },
+      {
+        "src": "assets/optimized/heidi-02-3b6823e891f1-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 58856
+      },
+      {
+        "src": "assets/optimized/heidi-02-3b6823e891f1-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 91224
+      },
+      {
+        "src": "assets/optimized/heidi-02-3b6823e891f1-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 154480
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/heidi-03.jpg": {
+    "originalBytes": 209997,
+    "variants": [
+      {
+        "src": "assets/optimized/heidi-03-f09f5d8e5422-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 34082
+      },
+      {
+        "src": "assets/optimized/heidi-03-f09f5d8e5422-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 80072
+      },
+      {
+        "src": "assets/optimized/heidi-03-f09f5d8e5422-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 124050
+      },
+      {
+        "src": "assets/optimized/heidi-03-f09f5d8e5422-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 213562
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/heidi-04.jpg": {
+    "originalBytes": 152275,
+    "variants": [
+      {
+        "src": "assets/optimized/heidi-04-d84357959aed-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 24782
+      },
+      {
+        "src": "assets/optimized/heidi-04-d84357959aed-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 51842
+      },
+      {
+        "src": "assets/optimized/heidi-04-d84357959aed-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 79298
+      },
+      {
+        "src": "assets/optimized/heidi-04-d84357959aed-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 135856
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/hela-01.jpg": {
+    "originalBytes": 227287,
+    "variants": [
+      {
+        "src": "assets/optimized/hela-01-9f742afd079a-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 33090
+      },
+      {
+        "src": "assets/optimized/hela-01-9f742afd079a-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 82690
+      },
+      {
+        "src": "assets/optimized/hela-01-9f742afd079a-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 140242
+      },
+      {
+        "src": "assets/optimized/hela-01-9f742afd079a-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 249738
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/hela-02.jpg": {
+    "originalBytes": 268450,
+    "variants": [
+      {
+        "src": "assets/optimized/hela-02-83c41b3a020e-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 36166
+      },
+      {
+        "src": "assets/optimized/hela-02-83c41b3a020e-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 98238
+      },
+      {
+        "src": "assets/optimized/hela-02-83c41b3a020e-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 169068
+      },
+      {
+        "src": "assets/optimized/hela-02-83c41b3a020e-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 310796
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/hela-03.jpg": {
+    "originalBytes": 224237,
+    "variants": [
+      {
+        "src": "assets/optimized/hela-03-d8fe9a24dfe3-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 34310
+      },
+      {
+        "src": "assets/optimized/hela-03-d8fe9a24dfe3-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 84272
+      },
+      {
+        "src": "assets/optimized/hela-03-d8fe9a24dfe3-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 138154
+      },
+      {
+        "src": "assets/optimized/hela-03-d8fe9a24dfe3-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 242996
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/hela-04.jpg": {
+    "originalBytes": 183575,
+    "variants": [
+      {
+        "src": "assets/optimized/hela-04-538f2312c18d-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 29840
+      },
+      {
+        "src": "assets/optimized/hela-04-538f2312c18d-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 66154
+      },
+      {
+        "src": "assets/optimized/hela-04-538f2312c18d-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 104846
+      },
+      {
+        "src": "assets/optimized/hela-04-538f2312c18d-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 179128
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10-07/hela-05.jpg": {
+    "originalBytes": 166988,
+    "variants": [
+      {
+        "src": "assets/optimized/hela-05-5cdd769dd8e5-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 27876
+      },
+      {
+        "src": "assets/optimized/hela-05-5cdd769dd8e5-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 58164
+      },
+      {
+        "src": "assets/optimized/hela-05-5cdd769dd8e5-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 91020
+      },
+      {
+        "src": "assets/optimized/hela-05-5cdd769dd8e5-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 157566
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/elf-03.jpg": {
+    "originalBytes": 183207,
+    "variants": [
+      {
+        "src": "assets/optimized/elf-03-da409bfe1d64-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 35906
+      },
+      {
+        "src": "assets/optimized/elf-03-da409bfe1d64-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 92292
+      },
+      {
+        "src": "assets/optimized/elf-03-da409bfe1d64-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 102890
+      },
+      {
+        "src": "assets/optimized/elf-03-da409bfe1d64-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 171096
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/elf-05.jpg": {
+    "originalBytes": 148081,
+    "variants": [
+      {
+        "src": "assets/optimized/elf-05-4bbdef790bac-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 26792
+      },
+      {
+        "src": "assets/optimized/elf-05-4bbdef790bac-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 68870
+      },
+      {
+        "src": "assets/optimized/elf-05-4bbdef790bac-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 79754
+      },
+      {
+        "src": "assets/optimized/elf-05-4bbdef790bac-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 132584
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fibi-02.jpg": {
+    "originalBytes": 124855,
+    "variants": [
+      {
+        "src": "assets/optimized/fibi-02-fb757d1dbefa-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 21116
+      },
+      {
+        "src": "assets/optimized/fibi-02-fb757d1dbefa-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 53088
+      },
+      {
+        "src": "assets/optimized/fibi-02-fb757d1dbefa-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 58100
+      },
+      {
+        "src": "assets/optimized/fibi-02-fb757d1dbefa-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 102694
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fibi-04.jpg": {
+    "originalBytes": 123090,
+    "variants": [
+      {
+        "src": "assets/optimized/fibi-04-b86e0f785cd7-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 20706
+      },
+      {
+        "src": "assets/optimized/fibi-04-b86e0f785cd7-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 50660
+      },
+      {
+        "src": "assets/optimized/fibi-04-b86e0f785cd7-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 56012
+      },
+      {
+        "src": "assets/optimized/fibi-04-b86e0f785cd7-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 98624
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fibi-06.jpg": {
+    "originalBytes": 118612,
+    "variants": [
+      {
+        "src": "assets/optimized/fibi-06-85b59cbc5d9c-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 20412
+      },
+      {
+        "src": "assets/optimized/fibi-06-85b59cbc5d9c-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 50036
+      },
+      {
+        "src": "assets/optimized/fibi-06-85b59cbc5d9c-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 52704
+      },
+      {
+        "src": "assets/optimized/fibi-06-85b59cbc5d9c-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 93304
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fibi-07.jpg": {
+    "originalBytes": 119764,
+    "variants": [
+      {
+        "src": "assets/optimized/fibi-07-b34558117195-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 20534
+      },
+      {
+        "src": "assets/optimized/fibi-07-b34558117195-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 49912
+      },
+      {
+        "src": "assets/optimized/fibi-07-b34558117195-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 54416
+      },
+      {
+        "src": "assets/optimized/fibi-07-b34558117195-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 97066
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fibi-portret.jpg": {
+    "originalBytes": 122945,
+    "variants": [
+      {
+        "src": "assets/optimized/fibi-portret-b189c9780fe6-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 20746
+      },
+      {
+        "src": "assets/optimized/fibi-portret-b189c9780fe6-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 52514
+      },
+      {
+        "src": "assets/optimized/fibi-portret-b189c9780fe6-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 57934
+      },
+      {
+        "src": "assets/optimized/fibi-portret-b189c9780fe6-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 104556
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fifi-03.jpg": {
+    "originalBytes": 143353,
+    "variants": [
+      {
+        "src": "assets/optimized/fifi-03-abff3dcbccac-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 25780
+      },
+      {
+        "src": "assets/optimized/fifi-03-abff3dcbccac-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 65694
+      },
+      {
+        "src": "assets/optimized/fifi-03-abff3dcbccac-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 69792
+      },
+      {
+        "src": "assets/optimized/fifi-03-abff3dcbccac-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 118962
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fifi-04.jpg": {
+    "originalBytes": 145500,
+    "variants": [
+      {
+        "src": "assets/optimized/fifi-04-5f9ba695e228-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 24858
+      },
+      {
+        "src": "assets/optimized/fifi-04-5f9ba695e228-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 63372
+      },
+      {
+        "src": "assets/optimized/fifi-04-5f9ba695e228-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 66816
+      },
+      {
+        "src": "assets/optimized/fifi-04-5f9ba695e228-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 117714
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fifi-portret.jpg": {
+    "originalBytes": 127305,
+    "variants": [
+      {
+        "src": "assets/optimized/fifi-portret-427cdef3e105-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 22716
+      },
+      {
+        "src": "assets/optimized/fifi-portret-427cdef3e105-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 55508
+      },
+      {
+        "src": "assets/optimized/fifi-portret-427cdef3e105-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 58220
+      },
+      {
+        "src": "assets/optimized/fifi-portret-427cdef3e105-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 102776
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fiona-03.jpg": {
+    "originalBytes": 140831,
+    "variants": [
+      {
+        "src": "assets/optimized/fiona-03-7a884975cf72-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 25672
+      },
+      {
+        "src": "assets/optimized/fiona-03-7a884975cf72-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 63396
+      },
+      {
+        "src": "assets/optimized/fiona-03-7a884975cf72-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 64690
+      },
+      {
+        "src": "assets/optimized/fiona-03-7a884975cf72-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 115954
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fiona-04.jpg": {
+    "originalBytes": 136814,
+    "variants": [
+      {
+        "src": "assets/optimized/fiona-04-f166f7863f2a-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 25012
+      },
+      {
+        "src": "assets/optimized/fiona-04-f166f7863f2a-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 60680
+      },
+      {
+        "src": "assets/optimized/fiona-04-f166f7863f2a-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 65194
+      },
+      {
+        "src": "assets/optimized/fiona-04-f166f7863f2a-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 111026
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/fionka-na-kocu.jpg": {
+    "originalBytes": 115212,
+    "variants": [
+      {
+        "src": "assets/optimized/fionka-na-kocu-53f3dff68d6f-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 19690
+      },
+      {
+        "src": "assets/optimized/fionka-na-kocu-53f3dff68d6f-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 48628
+      },
+      {
+        "src": "assets/optimized/fionka-na-kocu-53f3dff68d6f-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 51520
+      },
+      {
+        "src": "assets/optimized/fionka-na-kocu-53f3dff68d6f-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 92442
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/gabi-01.jpg": {
+    "originalBytes": 132903,
+    "variants": [
+      {
+        "src": "assets/optimized/gabi-01-154f483a5c9a-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 22702
+      },
+      {
+        "src": "assets/optimized/gabi-01-154f483a5c9a-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 59860
+      },
+      {
+        "src": "assets/optimized/gabi-01-154f483a5c9a-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 65138
+      },
+      {
+        "src": "assets/optimized/gabi-01-154f483a5c9a-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 113274
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/gabi-04.jpg": {
+    "originalBytes": 153724,
+    "variants": [
+      {
+        "src": "assets/optimized/gabi-04-65662ddf1346-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 27898
+      },
+      {
+        "src": "assets/optimized/gabi-04-65662ddf1346-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 67130
+      },
+      {
+        "src": "assets/optimized/gabi-04-65662ddf1346-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 75750
+      },
+      {
+        "src": "assets/optimized/gabi-04-65662ddf1346-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 131840
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/gabi-na-rekach.jpg": {
+    "originalBytes": 161621,
+    "variants": [
+      {
+        "src": "assets/optimized/gabi-na-rekach-441262429481-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 28876
+      },
+      {
+        "src": "assets/optimized/gabi-na-rekach-441262429481-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 71140
+      },
+      {
+        "src": "assets/optimized/gabi-na-rekach-441262429481-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 80658
+      },
+      {
+        "src": "assets/optimized/gabi-na-rekach-441262429481-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 141840
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/gacek-02.jpg": {
+    "originalBytes": 159814,
+    "variants": [
+      {
+        "src": "assets/optimized/gacek-02-ff144a0ebb1c-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 25230
+      },
+      {
+        "src": "assets/optimized/gacek-02-ff144a0ebb1c-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 70904
+      },
+      {
+        "src": "assets/optimized/gacek-02-ff144a0ebb1c-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 86906
+      },
+      {
+        "src": "assets/optimized/gacek-02-ff144a0ebb1c-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 151576
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/gacek-04.jpg": {
+    "originalBytes": 112217,
+    "variants": [
+      {
+        "src": "assets/optimized/gacek-04-25e4f75dfa1e-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 19866
+      },
+      {
+        "src": "assets/optimized/gacek-04-25e4f75dfa1e-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 49068
+      },
+      {
+        "src": "assets/optimized/gacek-04-25e4f75dfa1e-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 49798
+      },
+      {
+        "src": "assets/optimized/gacek-04-25e4f75dfa1e-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 85530
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/gacek-05.jpg": {
+    "originalBytes": 167265,
+    "variants": [
+      {
+        "src": "assets/optimized/gacek-05-285e44a63e12-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 33526
+      },
+      {
+        "src": "assets/optimized/gacek-05-285e44a63e12-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 79058
+      },
+      {
+        "src": "assets/optimized/gacek-05-285e44a63e12-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 85672
+      },
+      {
+        "src": "assets/optimized/gacek-05-285e44a63e12-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 141534
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/gacek-06.jpg": {
+    "originalBytes": 168919,
+    "variants": [
+      {
+        "src": "assets/optimized/gacek-06-ac1b31071747-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 32870
+      },
+      {
+        "src": "assets/optimized/gacek-06-ac1b31071747-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 76262
+      },
+      {
+        "src": "assets/optimized/gacek-06-ac1b31071747-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 86712
+      },
+      {
+        "src": "assets/optimized/gacek-06-ac1b31071747-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 148700
+      }
+    ]
+  },
+  "assets/photos/chihuahua-2026-10/gacek-na-rekach.jpg": {
+    "originalBytes": 122020,
+    "variants": [
+      {
+        "src": "assets/optimized/gacek-na-rekach-778bee62e8b0-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 21400
+      },
+      {
+        "src": "assets/optimized/gacek-na-rekach-778bee62e8b0-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 50416
+      },
+      {
+        "src": "assets/optimized/gacek-na-rekach-778bee62e8b0-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 53746
+      },
+      {
+        "src": "assets/optimized/gacek-na-rekach-778bee62e8b0-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 92342
+      }
+    ]
+  },
   "assets/photos/chihuahua-2026/chihuahua-2026-01.jpg": {
     "originalBytes": 105380,
     "variants": [
@@ -4106,29 +5771,6 @@
       }
     ]
   },
-  "assets/photos/chihuahua-2026/chihuahua-2026-07.jpg": {
-    "originalBytes": 175717,
-    "variants": [
-      {
-        "src": "assets/optimized/chihuahua-2026-07-53285f13f6d2-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 31784
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-07-53285f13f6d2-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 97530
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-07-53285f13f6d2-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 173416
-      }
-    ]
-  },
   "assets/photos/chihuahua-2026/chihuahua-2026-08.jpg": {
     "originalBytes": 142565,
     "variants": [
@@ -4255,6 +5897,12 @@
         "bytes": 26142
       },
       {
+        "src": "assets/optimized/chihuahua-2026-12-1f32c15fc631-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 51382
+      },
+      {
         "src": "assets/optimized/chihuahua-2026-12-1f32c15fc631-800.webp",
         "width": 800,
         "height": 1067,
@@ -4355,29 +6003,6 @@
       }
     ]
   },
-  "assets/photos/chihuahua-2026/chihuahua-2026-16.jpg": {
-    "originalBytes": 73940,
-    "variants": [
-      {
-        "src": "assets/optimized/chihuahua-2026-16-ed41b2991c68-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 13960
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-16-ed41b2991c68-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 32384
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-16-ed41b2991c68-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 53756
-      }
-    ]
-  },
   "assets/photos/chihuahua-2026/chihuahua-2026-17.jpg": {
     "originalBytes": 82052,
     "variants": [
@@ -4436,29 +6061,6 @@
       }
     ]
   },
-  "assets/photos/chihuahua-2026/chihuahua-2026-19.jpg": {
-    "originalBytes": 82052,
-    "variants": [
-      {
-        "src": "assets/optimized/chihuahua-2026-19-83e2dad74348-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 15300
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-19-83e2dad74348-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 36368
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-19-83e2dad74348-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 61196
-      }
-    ]
-  },
   "assets/photos/chihuahua-2026/chihuahua-2026-20.jpg": {
     "originalBytes": 138368,
     "variants": [
@@ -4514,52 +6116,6 @@
         "width": 1200,
         "height": 1600,
         "bytes": 63392
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026/chihuahua-2026-22.jpg": {
-    "originalBytes": 140878,
-    "variants": [
-      {
-        "src": "assets/optimized/chihuahua-2026-22-e012fd03bc43-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 25550
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-22-e012fd03bc43-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 68792
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-22-e012fd03bc43-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 119660
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026/chihuahua-2026-23.jpg": {
-    "originalBytes": 136430,
-    "variants": [
-      {
-        "src": "assets/optimized/chihuahua-2026-23-13cc698a0364-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 25900
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-23-13cc698a0364-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 66812
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-23-13cc698a0364-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 112540
       }
     ]
   },
@@ -4853,29 +6409,6 @@
       }
     ]
   },
-  "assets/photos/chihuahua-2026/chihuahua-2026-34.jpg": {
-    "originalBytes": 167650,
-    "variants": [
-      {
-        "src": "assets/optimized/chihuahua-2026-34-01c4f80dad79-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 28968
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-34-01c4f80dad79-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 93776
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-34-01c4f80dad79-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 162656
-      }
-    ]
-  },
   "assets/photos/chihuahua-2026/chihuahua-2026-35.jpg": {
     "originalBytes": 164279,
     "variants": [
@@ -4989,29 +6522,6 @@
         "width": 1200,
         "height": 1600,
         "bytes": 109698
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026/chihuahua-2026-39.jpg": {
-    "originalBytes": 126046,
-    "variants": [
-      {
-        "src": "assets/optimized/chihuahua-2026-39-99a01696c85f-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 22490
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-39-99a01696c85f-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 57576
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-39-99a01696c85f-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 102088
       }
     ]
   },
@@ -5740,29 +7250,6 @@
       }
     ]
   },
-  "assets/photos/chihuahua-2026/chihuahua-2026-65.jpg": {
-    "originalBytes": 135006,
-    "variants": [
-      {
-        "src": "assets/optimized/chihuahua-2026-65-db106e875c86-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 27178
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-65-db106e875c86-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 63336
-      },
-      {
-        "src": "assets/optimized/chihuahua-2026-65-db106e875c86-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 107380
-      }
-    ]
-  },
   "assets/photos/chihuahua-2026/chihuahua-2026-66.jpg": {
     "originalBytes": 233818,
     "variants": [
@@ -6425,6 +7912,64 @@
       }
     ]
   },
+  "assets/photos/puppy-coddy-20261007.jpg": {
+    "originalBytes": 157496,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-coddy-20261007-3ca437a2fda8-400.webp",
+        "width": 400,
+        "height": 400,
+        "bytes": 20088
+      },
+      {
+        "src": "assets/optimized/puppy-coddy-20261007-3ca437a2fda8-600.webp",
+        "width": 600,
+        "height": 600,
+        "bytes": 39158
+      },
+      {
+        "src": "assets/optimized/puppy-coddy-20261007-3ca437a2fda8-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 58910
+      },
+      {
+        "src": "assets/optimized/puppy-coddy-20261007-3ca437a2fda8-1040.webp",
+        "width": 1040,
+        "height": 1040,
+        "bytes": 83724
+      }
+    ]
+  },
+  "assets/photos/puppy-czarus-20261007.jpg": {
+    "originalBytes": 218319,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-czarus-20261007-e7e34ec904ae-400.webp",
+        "width": 400,
+        "height": 400,
+        "bytes": 20840
+      },
+      {
+        "src": "assets/optimized/puppy-czarus-20261007-e7e34ec904ae-600.webp",
+        "width": 600,
+        "height": 600,
+        "bytes": 40968
+      },
+      {
+        "src": "assets/optimized/puppy-czarus-20261007-e7e34ec904ae-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 59706
+      },
+      {
+        "src": "assets/optimized/puppy-czarus-20261007-e7e34ec904ae-900.webp",
+        "width": 900,
+        "height": 900,
+        "bytes": 70606
+      }
+    ]
+  },
   "assets/photos/puppy-czekoladowy-dlugowlosy-1.jpg": {
     "originalBytes": 133431,
     "variants": [
@@ -6480,6 +8025,348 @@
         "width": 1200,
         "height": 1600,
         "bytes": 191452
+      }
+    ]
+  },
+  "assets/photos/puppy-elf-czarny.jpg": {
+    "originalBytes": 163529,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-elf-czarny-3d994188aa89-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 30276
+      },
+      {
+        "src": "assets/optimized/puppy-elf-czarny-3d994188aa89-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 78080
+      },
+      {
+        "src": "assets/optimized/puppy-elf-czarny-3d994188aa89-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 84776
+      },
+      {
+        "src": "assets/optimized/puppy-elf-czarny-3d994188aa89-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 141850
+      }
+    ]
+  },
+  "assets/photos/puppy-fibi-niebieska.jpg": {
+    "originalBytes": 130396,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-fibi-niebieska-c42e99feaa8c-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 22050
+      },
+      {
+        "src": "assets/optimized/puppy-fibi-niebieska-c42e99feaa8c-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 57320
+      },
+      {
+        "src": "assets/optimized/puppy-fibi-niebieska-c42e99feaa8c-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 61712
+      },
+      {
+        "src": "assets/optimized/puppy-fibi-niebieska-c42e99feaa8c-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 110086
+      }
+    ]
+  },
+  "assets/photos/puppy-fifi-niebieska.jpg": {
+    "originalBytes": 122056,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-fifi-niebieska-091eb674f5b8-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 21714
+      },
+      {
+        "src": "assets/optimized/puppy-fifi-niebieska-091eb674f5b8-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 52118
+      },
+      {
+        "src": "assets/optimized/puppy-fifi-niebieska-091eb674f5b8-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 55000
+      },
+      {
+        "src": "assets/optimized/puppy-fifi-niebieska-091eb674f5b8-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 94320
+      }
+    ]
+  },
+  "assets/photos/puppy-fionka-bezowa.jpg": {
+    "originalBytes": 130888,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-fionka-bezowa-0a8932fc407f-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 22204
+      },
+      {
+        "src": "assets/optimized/puppy-fionka-bezowa-0a8932fc407f-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 54430
+      },
+      {
+        "src": "assets/optimized/puppy-fionka-bezowa-0a8932fc407f-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 61628
+      },
+      {
+        "src": "assets/optimized/puppy-fionka-bezowa-0a8932fc407f-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 104564
+      }
+    ]
+  },
+  "assets/photos/puppy-fionka-liliowa.jpg": {
+    "originalBytes": 209547,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-fionka-liliowa-5caa9e91d1ec-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 44768
+      },
+      {
+        "src": "assets/optimized/puppy-fionka-liliowa-5caa9e91d1ec-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 77470
+      },
+      {
+        "src": "assets/optimized/puppy-fionka-liliowa-5caa9e91d1ec-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 109770
+      },
+      {
+        "src": "assets/optimized/puppy-fionka-liliowa-5caa9e91d1ec-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 176454
+      }
+    ]
+  },
+  "assets/photos/puppy-gabi-czekoladowa.jpg": {
+    "originalBytes": 141274,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-gabi-czekoladowa-c3e982539817-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 24574
+      },
+      {
+        "src": "assets/optimized/puppy-gabi-czekoladowa-c3e982539817-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 64600
+      },
+      {
+        "src": "assets/optimized/puppy-gabi-czekoladowa-c3e982539817-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 71558
+      },
+      {
+        "src": "assets/optimized/puppy-gabi-czekoladowa-c3e982539817-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 122210
+      }
+    ]
+  },
+  "assets/photos/puppy-gacek-czekoladowy-podpalany.jpg": {
+    "originalBytes": 151707,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-gacek-czekoladowy-podpalany-8f3b3237be44-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 24096
+      },
+      {
+        "src": "assets/optimized/puppy-gacek-czekoladowy-podpalany-8f3b3237be44-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 66468
+      },
+      {
+        "src": "assets/optimized/puppy-gacek-czekoladowy-podpalany-8f3b3237be44-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 80600
+      },
+      {
+        "src": "assets/optimized/puppy-gacek-czekoladowy-podpalany-8f3b3237be44-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 140314
+      }
+    ]
+  },
+  "assets/photos/puppy-haczi-best.jpg": {
+    "originalBytes": 162649,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-haczi-best-d6f1f7880df0-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 34072
+      },
+      {
+        "src": "assets/optimized/puppy-haczi-best-d6f1f7880df0-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 57688
+      },
+      {
+        "src": "assets/optimized/puppy-haczi-best-d6f1f7880df0-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 81022
+      },
+      {
+        "src": "assets/optimized/puppy-haczi-best-d6f1f7880df0-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 130912
+      }
+    ]
+  },
+  "assets/photos/puppy-hana-20261007.jpg": {
+    "originalBytes": 165218,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-hana-20261007-bfdca40dda4a-400.webp",
+        "width": 400,
+        "height": 400,
+        "bytes": 33448
+      },
+      {
+        "src": "assets/optimized/puppy-hana-20261007-bfdca40dda4a-600.webp",
+        "width": 600,
+        "height": 600,
+        "bytes": 65696
+      },
+      {
+        "src": "assets/optimized/puppy-hana-20261007-bfdca40dda4a-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 94294
+      },
+      {
+        "src": "assets/optimized/puppy-hana-20261007-bfdca40dda4a-900.webp",
+        "width": 900,
+        "height": 900,
+        "bytes": 105410
+      }
+    ]
+  },
+  "assets/photos/puppy-havana-20261007.jpg": {
+    "originalBytes": 169293,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-havana-20261007-6e20daa15177-400.webp",
+        "width": 400,
+        "height": 400,
+        "bytes": 19498
+      },
+      {
+        "src": "assets/optimized/puppy-havana-20261007-6e20daa15177-600.webp",
+        "width": 600,
+        "height": 600,
+        "bytes": 36320
+      },
+      {
+        "src": "assets/optimized/puppy-havana-20261007-6e20daa15177-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 53282
+      },
+      {
+        "src": "assets/optimized/puppy-havana-20261007-6e20daa15177-1080.webp",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 80958
+      }
+    ]
+  },
+  "assets/photos/puppy-heidi-20261007.jpg": {
+    "originalBytes": 227846,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-heidi-20261007-cf89a1a34276-400.webp",
+        "width": 400,
+        "height": 400,
+        "bytes": 23516
+      },
+      {
+        "src": "assets/optimized/puppy-heidi-20261007-cf89a1a34276-600.webp",
+        "width": 600,
+        "height": 600,
+        "bytes": 46538
+      },
+      {
+        "src": "assets/optimized/puppy-heidi-20261007-cf89a1a34276-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 69924
+      },
+      {
+        "src": "assets/optimized/puppy-heidi-20261007-cf89a1a34276-900.webp",
+        "width": 900,
+        "height": 900,
+        "bytes": 83034
+      }
+    ]
+  },
+  "assets/photos/puppy-hela-20261007.jpg": {
+    "originalBytes": 197927,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-hela-20261007-5ac94582a49b-400.webp",
+        "width": 400,
+        "height": 400,
+        "bytes": 29234
+      },
+      {
+        "src": "assets/optimized/puppy-hela-20261007-5ac94582a49b-600.webp",
+        "width": 600,
+        "height": 600,
+        "bytes": 55718
+      },
+      {
+        "src": "assets/optimized/puppy-hela-20261007-5ac94582a49b-780.webp",
+        "width": 780,
+        "height": 780,
+        "bytes": 79416
       }
     ]
   },
@@ -6616,911 +8503,6 @@
       }
     ]
   },
-  "assets/opinie/benio.jpg": {
-    "originalBytes": 174296,
-    "variants": [
-      {
-        "src": "assets/optimized/benio-473dcb00e47c-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 33826
-      },
-      {
-        "src": "assets/optimized/benio-473dcb00e47c-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 90736
-      },
-      {
-        "src": "assets/optimized/benio-473dcb00e47c-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 108016
-      },
-      {
-        "src": "assets/optimized/benio-473dcb00e47c-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 190676
-      },
-      {
-        "src": "assets/optimized/benio-473dcb00e47c-1242.webp",
-        "width": 1242,
-        "height": 1656,
-        "bytes": 193648
-      }
-    ]
-  },
-  "assets/opinie/dyzio.jpg": {
-    "originalBytes": 349937,
-    "variants": [
-      {
-        "src": "assets/optimized/dyzio-9d647e331cd5-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 56850
-      },
-      {
-        "src": "assets/optimized/dyzio-9d647e331cd5-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 136012
-      },
-      {
-        "src": "assets/optimized/dyzio-9d647e331cd5-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 169064
-      },
-      {
-        "src": "assets/optimized/dyzio-9d647e331cd5-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 301118
-      },
-      {
-        "src": "assets/optimized/dyzio-9d647e331cd5-1536.webp",
-        "width": 1536,
-        "height": 2048,
-        "bytes": 382730
-      }
-    ]
-  },
-  "assets/opinie/GABI.jpg": {
-    "originalBytes": 63983,
-    "variants": [
-      {
-        "src": "assets/optimized/gabi-d71e13a99ac5-400.webp",
-        "width": 400,
-        "height": 416,
-        "bytes": 16444
-      },
-      {
-        "src": "assets/optimized/gabi-d71e13a99ac5-600.webp",
-        "width": 600,
-        "height": 625,
-        "bytes": 44556
-      },
-      {
-        "src": "assets/optimized/gabi-d71e13a99ac5-800.webp",
-        "width": 800,
-        "height": 833,
-        "bytes": 51520
-      },
-      {
-        "src": "assets/optimized/gabi-d71e13a99ac5-922.webp",
-        "width": 922,
-        "height": 960,
-        "bytes": 64814
-      }
-    ]
-  },
-  "assets/opinie/op-13.webp": {
-    "originalBytes": 71964,
-    "variants": [
-      {
-        "src": "assets/optimized/op-13-30536e83389e-400.webp",
-        "width": 400,
-        "height": 415,
-        "bytes": 26530
-      },
-      {
-        "src": "assets/optimized/op-13-30536e83389e-600.webp",
-        "width": 600,
-        "height": 622,
-        "bytes": 60360
-      },
-      {
-        "src": "assets/optimized/op-13-30536e83389e-650.webp",
-        "width": 650,
-        "height": 674,
-        "bytes": 56798
-      }
-    ]
-  },
-  "assets/photos/puppy-elf-czarny.jpg": {
-    "originalBytes": 163529,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-elf-czarny-3d994188aa89-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 30276
-      },
-      {
-        "src": "assets/optimized/puppy-elf-czarny-3d994188aa89-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 78080
-      },
-      {
-        "src": "assets/optimized/puppy-elf-czarny-3d994188aa89-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 84776
-      },
-      {
-        "src": "assets/optimized/puppy-elf-czarny-3d994188aa89-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 141850
-      }
-    ]
-  },
-  "assets/photos/puppy-gabi-czekoladowa.jpg": {
-    "originalBytes": 141274,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-gabi-czekoladowa-c3e982539817-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 24574
-      },
-      {
-        "src": "assets/optimized/puppy-gabi-czekoladowa-c3e982539817-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 64600
-      },
-      {
-        "src": "assets/optimized/puppy-gabi-czekoladowa-c3e982539817-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 71558
-      },
-      {
-        "src": "assets/optimized/puppy-gabi-czekoladowa-c3e982539817-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 122210
-      }
-    ]
-  },
-  "assets/photos/puppy-gacek-czekoladowy-podpalany.jpg": {
-    "originalBytes": 151707,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-gacek-czekoladowy-podpalany-8f3b3237be44-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 24096
-      },
-      {
-        "src": "assets/optimized/puppy-gacek-czekoladowy-podpalany-8f3b3237be44-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 66468
-      },
-      {
-        "src": "assets/optimized/puppy-gacek-czekoladowy-podpalany-8f3b3237be44-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 80600
-      },
-      {
-        "src": "assets/optimized/puppy-gacek-czekoladowy-podpalany-8f3b3237be44-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 140314
-      }
-    ]
-  },
-  "assets/photos/puppy-fibi-niebieska.jpg": {
-    "originalBytes": 130396,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-fibi-niebieska-c42e99feaa8c-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 22050
-      },
-      {
-        "src": "assets/optimized/puppy-fibi-niebieska-c42e99feaa8c-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 57320
-      },
-      {
-        "src": "assets/optimized/puppy-fibi-niebieska-c42e99feaa8c-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 61712
-      },
-      {
-        "src": "assets/optimized/puppy-fibi-niebieska-c42e99feaa8c-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 110086
-      }
-    ]
-  },
-  "assets/photos/puppy-fifi-niebieska.jpg": {
-    "originalBytes": 122056,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-fifi-niebieska-091eb674f5b8-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 21714
-      },
-      {
-        "src": "assets/optimized/puppy-fifi-niebieska-091eb674f5b8-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 52118
-      },
-      {
-        "src": "assets/optimized/puppy-fifi-niebieska-091eb674f5b8-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 55000
-      },
-      {
-        "src": "assets/optimized/puppy-fifi-niebieska-091eb674f5b8-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 94320
-      }
-    ]
-  },
-  "assets/photos/puppy-fionka-bezowa.jpg": {
-    "originalBytes": 130888,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-fionka-bezowa-0a8932fc407f-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 22204
-      },
-      {
-        "src": "assets/optimized/puppy-fionka-bezowa-0a8932fc407f-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 54430
-      },
-      {
-        "src": "assets/optimized/puppy-fionka-bezowa-0a8932fc407f-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 61628
-      },
-      {
-        "src": "assets/optimized/puppy-fionka-bezowa-0a8932fc407f-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 104564
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fifi-portret.jpg": {
-    "originalBytes": 127305,
-    "variants": [
-      {
-        "src": "assets/optimized/fifi-portret-427cdef3e105-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 22716
-      },
-      {
-        "src": "assets/optimized/fifi-portret-427cdef3e105-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 55508
-      },
-      {
-        "src": "assets/optimized/fifi-portret-427cdef3e105-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 58220
-      },
-      {
-        "src": "assets/optimized/fifi-portret-427cdef3e105-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 102776
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/gabi-na-rekach.jpg": {
-    "originalBytes": 161621,
-    "variants": [
-      {
-        "src": "assets/optimized/gabi-na-rekach-441262429481-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 28876
-      },
-      {
-        "src": "assets/optimized/gabi-na-rekach-441262429481-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 71140
-      },
-      {
-        "src": "assets/optimized/gabi-na-rekach-441262429481-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 80658
-      },
-      {
-        "src": "assets/optimized/gabi-na-rekach-441262429481-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 141840
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/gacek-na-rekach.jpg": {
-    "originalBytes": 122020,
-    "variants": [
-      {
-        "src": "assets/optimized/gacek-na-rekach-778bee62e8b0-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 21400
-      },
-      {
-        "src": "assets/optimized/gacek-na-rekach-778bee62e8b0-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 50416
-      },
-      {
-        "src": "assets/optimized/gacek-na-rekach-778bee62e8b0-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 53746
-      },
-      {
-        "src": "assets/optimized/gacek-na-rekach-778bee62e8b0-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 92342
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fibi-portret.jpg": {
-    "originalBytes": 122945,
-    "variants": [
-      {
-        "src": "assets/optimized/fibi-portret-b189c9780fe6-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 20746
-      },
-      {
-        "src": "assets/optimized/fibi-portret-b189c9780fe6-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 52514
-      },
-      {
-        "src": "assets/optimized/fibi-portret-b189c9780fe6-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 57934
-      },
-      {
-        "src": "assets/optimized/fibi-portret-b189c9780fe6-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 104556
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fionka-na-kocu.jpg": {
-    "originalBytes": 115212,
-    "variants": [
-      {
-        "src": "assets/optimized/fionka-na-kocu-53f3dff68d6f-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 19690
-      },
-      {
-        "src": "assets/optimized/fionka-na-kocu-53f3dff68d6f-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 48628
-      },
-      {
-        "src": "assets/optimized/fionka-na-kocu-53f3dff68d6f-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 51520
-      },
-      {
-        "src": "assets/optimized/fionka-na-kocu-53f3dff68d6f-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 92442
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/elf-03.jpg": {
-    "originalBytes": 183207,
-    "variants": [
-      {
-        "src": "assets/optimized/elf-03-da409bfe1d64-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 35906
-      },
-      {
-        "src": "assets/optimized/elf-03-da409bfe1d64-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 92292
-      },
-      {
-        "src": "assets/optimized/elf-03-da409bfe1d64-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 102890
-      },
-      {
-        "src": "assets/optimized/elf-03-da409bfe1d64-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 171096
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/elf-05.jpg": {
-    "originalBytes": 148081,
-    "variants": [
-      {
-        "src": "assets/optimized/elf-05-4bbdef790bac-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 26792
-      },
-      {
-        "src": "assets/optimized/elf-05-4bbdef790bac-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 68870
-      },
-      {
-        "src": "assets/optimized/elf-05-4bbdef790bac-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 79754
-      },
-      {
-        "src": "assets/optimized/elf-05-4bbdef790bac-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 132584
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fibi-02.jpg": {
-    "originalBytes": 124855,
-    "variants": [
-      {
-        "src": "assets/optimized/fibi-02-fb757d1dbefa-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 21116
-      },
-      {
-        "src": "assets/optimized/fibi-02-fb757d1dbefa-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 53088
-      },
-      {
-        "src": "assets/optimized/fibi-02-fb757d1dbefa-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 58100
-      },
-      {
-        "src": "assets/optimized/fibi-02-fb757d1dbefa-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 102694
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fibi-04.jpg": {
-    "originalBytes": 123090,
-    "variants": [
-      {
-        "src": "assets/optimized/fibi-04-b86e0f785cd7-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 20706
-      },
-      {
-        "src": "assets/optimized/fibi-04-b86e0f785cd7-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 50660
-      },
-      {
-        "src": "assets/optimized/fibi-04-b86e0f785cd7-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 56012
-      },
-      {
-        "src": "assets/optimized/fibi-04-b86e0f785cd7-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 98624
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fibi-06.jpg": {
-    "originalBytes": 118612,
-    "variants": [
-      {
-        "src": "assets/optimized/fibi-06-85b59cbc5d9c-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 20412
-      },
-      {
-        "src": "assets/optimized/fibi-06-85b59cbc5d9c-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 50036
-      },
-      {
-        "src": "assets/optimized/fibi-06-85b59cbc5d9c-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 52704
-      },
-      {
-        "src": "assets/optimized/fibi-06-85b59cbc5d9c-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 93304
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fibi-07.jpg": {
-    "originalBytes": 119764,
-    "variants": [
-      {
-        "src": "assets/optimized/fibi-07-b34558117195-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 20534
-      },
-      {
-        "src": "assets/optimized/fibi-07-b34558117195-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 49912
-      },
-      {
-        "src": "assets/optimized/fibi-07-b34558117195-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 54416
-      },
-      {
-        "src": "assets/optimized/fibi-07-b34558117195-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 97066
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fifi-03.jpg": {
-    "originalBytes": 143353,
-    "variants": [
-      {
-        "src": "assets/optimized/fifi-03-abff3dcbccac-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 25780
-      },
-      {
-        "src": "assets/optimized/fifi-03-abff3dcbccac-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 65694
-      },
-      {
-        "src": "assets/optimized/fifi-03-abff3dcbccac-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 69792
-      },
-      {
-        "src": "assets/optimized/fifi-03-abff3dcbccac-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 118962
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fifi-04.jpg": {
-    "originalBytes": 145500,
-    "variants": [
-      {
-        "src": "assets/optimized/fifi-04-5f9ba695e228-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 24858
-      },
-      {
-        "src": "assets/optimized/fifi-04-5f9ba695e228-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 63372
-      },
-      {
-        "src": "assets/optimized/fifi-04-5f9ba695e228-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 66816
-      },
-      {
-        "src": "assets/optimized/fifi-04-5f9ba695e228-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 117714
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fiona-03.jpg": {
-    "originalBytes": 140831,
-    "variants": [
-      {
-        "src": "assets/optimized/fiona-03-7a884975cf72-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 25672
-      },
-      {
-        "src": "assets/optimized/fiona-03-7a884975cf72-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 63396
-      },
-      {
-        "src": "assets/optimized/fiona-03-7a884975cf72-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 64690
-      },
-      {
-        "src": "assets/optimized/fiona-03-7a884975cf72-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 115954
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/fiona-04.jpg": {
-    "originalBytes": 136814,
-    "variants": [
-      {
-        "src": "assets/optimized/fiona-04-f166f7863f2a-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 25012
-      },
-      {
-        "src": "assets/optimized/fiona-04-f166f7863f2a-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 60680
-      },
-      {
-        "src": "assets/optimized/fiona-04-f166f7863f2a-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 65194
-      },
-      {
-        "src": "assets/optimized/fiona-04-f166f7863f2a-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 111026
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/gabi-01.jpg": {
-    "originalBytes": 132903,
-    "variants": [
-      {
-        "src": "assets/optimized/gabi-01-154f483a5c9a-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 22702
-      },
-      {
-        "src": "assets/optimized/gabi-01-154f483a5c9a-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 59860
-      },
-      {
-        "src": "assets/optimized/gabi-01-154f483a5c9a-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 65138
-      },
-      {
-        "src": "assets/optimized/gabi-01-154f483a5c9a-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 113274
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/gabi-04.jpg": {
-    "originalBytes": 153724,
-    "variants": [
-      {
-        "src": "assets/optimized/gabi-04-65662ddf1346-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 27898
-      },
-      {
-        "src": "assets/optimized/gabi-04-65662ddf1346-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 67130
-      },
-      {
-        "src": "assets/optimized/gabi-04-65662ddf1346-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 75750
-      },
-      {
-        "src": "assets/optimized/gabi-04-65662ddf1346-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 131840
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/gacek-02.jpg": {
-    "originalBytes": 159814,
-    "variants": [
-      {
-        "src": "assets/optimized/gacek-02-ff144a0ebb1c-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 25230
-      },
-      {
-        "src": "assets/optimized/gacek-02-ff144a0ebb1c-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 70904
-      },
-      {
-        "src": "assets/optimized/gacek-02-ff144a0ebb1c-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 86906
-      },
-      {
-        "src": "assets/optimized/gacek-02-ff144a0ebb1c-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 151576
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/gacek-04.jpg": {
-    "originalBytes": 112217,
-    "variants": [
-      {
-        "src": "assets/optimized/gacek-04-25e4f75dfa1e-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 19866
-      },
-      {
-        "src": "assets/optimized/gacek-04-25e4f75dfa1e-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 49068
-      },
-      {
-        "src": "assets/optimized/gacek-04-25e4f75dfa1e-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 49798
-      },
-      {
-        "src": "assets/optimized/gacek-04-25e4f75dfa1e-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 85530
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/gacek-05.jpg": {
-    "originalBytes": 167265,
-    "variants": [
-      {
-        "src": "assets/optimized/gacek-05-285e44a63e12-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 33526
-      },
-      {
-        "src": "assets/optimized/gacek-05-285e44a63e12-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 79058
-      },
-      {
-        "src": "assets/optimized/gacek-05-285e44a63e12-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 85672
-      },
-      {
-        "src": "assets/optimized/gacek-05-285e44a63e12-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 141534
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10/gacek-06.jpg": {
-    "originalBytes": 168919,
-    "variants": [
-      {
-        "src": "assets/optimized/gacek-06-ac1b31071747-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 32870
-      },
-      {
-        "src": "assets/optimized/gacek-06-ac1b31071747-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 76262
-      },
-      {
-        "src": "assets/optimized/gacek-06-ac1b31071747-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 86712
-      },
-      {
-        "src": "assets/optimized/gacek-06-ac1b31071747-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 148700
-      }
-    ]
-  },
   "assets/logo-swkipr.png": {
     "originalBytes": 70698,
     "variants": [
@@ -7551,1276 +8533,6 @@
         "width": 433,
         "height": 484,
         "bytes": 79312
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/hana-01.jpg": {
-    "originalBytes": 194244,
-    "variants": [
-      {
-        "src": "assets/optimized/hana-01-e393632731b0-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 38856
-      },
-      {
-        "src": "assets/optimized/hana-01-e393632731b0-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 80036
-      },
-      {
-        "src": "assets/optimized/hana-01-e393632731b0-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 116750
-      },
-      {
-        "src": "assets/optimized/hana-01-e393632731b0-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 190742
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/hana-02.jpg": {
-    "originalBytes": 165999,
-    "variants": [
-      {
-        "src": "assets/optimized/hana-02-06d6f52f70bd-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 30826
-      },
-      {
-        "src": "assets/optimized/hana-02-06d6f52f70bd-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 60794
-      },
-      {
-        "src": "assets/optimized/hana-02-06d6f52f70bd-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 91980
-      },
-      {
-        "src": "assets/optimized/hana-02-06d6f52f70bd-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 153914
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/hana-03.jpg": {
-    "originalBytes": 152876,
-    "variants": [
-      {
-        "src": "assets/optimized/hana-03-91d9555e1868-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 28500
-      },
-      {
-        "src": "assets/optimized/hana-03-91d9555e1868-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 55444
-      },
-      {
-        "src": "assets/optimized/hana-03-91d9555e1868-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 82400
-      },
-      {
-        "src": "assets/optimized/hana-03-91d9555e1868-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 135814
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/hana-04.jpg": {
-    "originalBytes": 217830,
-    "variants": [
-      {
-        "src": "assets/optimized/hana-04-0e545ff8e305-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 38482
-      },
-      {
-        "src": "assets/optimized/hana-04-0e545ff8e305-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 89972
-      },
-      {
-        "src": "assets/optimized/hana-04-0e545ff8e305-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 141208
-      },
-      {
-        "src": "assets/optimized/hana-04-0e545ff8e305-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 236998
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/hana-05.jpg": {
-    "originalBytes": 127464,
-    "variants": [
-      {
-        "src": "assets/optimized/hana-05-7453e45fff3c-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 23200
-      },
-      {
-        "src": "assets/optimized/hana-05-7453e45fff3c-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 43184
-      },
-      {
-        "src": "assets/optimized/hana-05-7453e45fff3c-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 60482
-      },
-      {
-        "src": "assets/optimized/hana-05-7453e45fff3c-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 100888
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/hela-01.jpg": {
-    "originalBytes": 227287,
-    "variants": [
-      {
-        "src": "assets/optimized/hela-01-9f742afd079a-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 33090
-      },
-      {
-        "src": "assets/optimized/hela-01-9f742afd079a-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 82690
-      },
-      {
-        "src": "assets/optimized/hela-01-9f742afd079a-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 140242
-      },
-      {
-        "src": "assets/optimized/hela-01-9f742afd079a-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 249738
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/hela-02.jpg": {
-    "originalBytes": 268450,
-    "variants": [
-      {
-        "src": "assets/optimized/hela-02-83c41b3a020e-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 36166
-      },
-      {
-        "src": "assets/optimized/hela-02-83c41b3a020e-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 98238
-      },
-      {
-        "src": "assets/optimized/hela-02-83c41b3a020e-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 169068
-      },
-      {
-        "src": "assets/optimized/hela-02-83c41b3a020e-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 310796
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/hela-03.jpg": {
-    "originalBytes": 224237,
-    "variants": [
-      {
-        "src": "assets/optimized/hela-03-d8fe9a24dfe3-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 34310
-      },
-      {
-        "src": "assets/optimized/hela-03-d8fe9a24dfe3-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 84272
-      },
-      {
-        "src": "assets/optimized/hela-03-d8fe9a24dfe3-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 138154
-      },
-      {
-        "src": "assets/optimized/hela-03-d8fe9a24dfe3-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 242996
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/hela-04.jpg": {
-    "originalBytes": 183575,
-    "variants": [
-      {
-        "src": "assets/optimized/hela-04-538f2312c18d-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 29840
-      },
-      {
-        "src": "assets/optimized/hela-04-538f2312c18d-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 66154
-      },
-      {
-        "src": "assets/optimized/hela-04-538f2312c18d-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 104846
-      },
-      {
-        "src": "assets/optimized/hela-04-538f2312c18d-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 179128
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/hela-05.jpg": {
-    "originalBytes": 166988,
-    "variants": [
-      {
-        "src": "assets/optimized/hela-05-5cdd769dd8e5-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 27876
-      },
-      {
-        "src": "assets/optimized/hela-05-5cdd769dd8e5-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 58164
-      },
-      {
-        "src": "assets/optimized/hela-05-5cdd769dd8e5-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 91020
-      },
-      {
-        "src": "assets/optimized/hela-05-5cdd769dd8e5-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 157566
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/heidi-01.jpg": {
-    "originalBytes": 177966,
-    "variants": [
-      {
-        "src": "assets/optimized/heidi-01-636b66ab9907-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 30712
-      },
-      {
-        "src": "assets/optimized/heidi-01-636b66ab9907-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 65164
-      },
-      {
-        "src": "assets/optimized/heidi-01-636b66ab9907-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 101360
-      },
-      {
-        "src": "assets/optimized/heidi-01-636b66ab9907-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 169440
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/heidi-02.jpg": {
-    "originalBytes": 165121,
-    "variants": [
-      {
-        "src": "assets/optimized/heidi-02-3b6823e891f1-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 27232
-      },
-      {
-        "src": "assets/optimized/heidi-02-3b6823e891f1-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 58856
-      },
-      {
-        "src": "assets/optimized/heidi-02-3b6823e891f1-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 91224
-      },
-      {
-        "src": "assets/optimized/heidi-02-3b6823e891f1-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 154480
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/heidi-03.jpg": {
-    "originalBytes": 209997,
-    "variants": [
-      {
-        "src": "assets/optimized/heidi-03-f09f5d8e5422-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 34082
-      },
-      {
-        "src": "assets/optimized/heidi-03-f09f5d8e5422-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 80072
-      },
-      {
-        "src": "assets/optimized/heidi-03-f09f5d8e5422-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 124050
-      },
-      {
-        "src": "assets/optimized/heidi-03-f09f5d8e5422-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 213562
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/heidi-04.jpg": {
-    "originalBytes": 152275,
-    "variants": [
-      {
-        "src": "assets/optimized/heidi-04-d84357959aed-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 24782
-      },
-      {
-        "src": "assets/optimized/heidi-04-d84357959aed-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 51842
-      },
-      {
-        "src": "assets/optimized/heidi-04-d84357959aed-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 79298
-      },
-      {
-        "src": "assets/optimized/heidi-04-d84357959aed-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 135856
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/havana-01.jpg": {
-    "originalBytes": 131728,
-    "variants": [
-      {
-        "src": "assets/optimized/havana-01-6e2f573190a3-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 22582
-      },
-      {
-        "src": "assets/optimized/havana-01-6e2f573190a3-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 43240
-      },
-      {
-        "src": "assets/optimized/havana-01-6e2f573190a3-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 63914
-      },
-      {
-        "src": "assets/optimized/havana-01-6e2f573190a3-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 110960
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/havana-02.jpg": {
-    "originalBytes": 136265,
-    "variants": [
-      {
-        "src": "assets/optimized/havana-02-99f0781ddb10-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 22306
-      },
-      {
-        "src": "assets/optimized/havana-02-99f0781ddb10-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 45260
-      },
-      {
-        "src": "assets/optimized/havana-02-99f0781ddb10-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 68158
-      },
-      {
-        "src": "assets/optimized/havana-02-99f0781ddb10-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 118066
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/havana-03.jpg": {
-    "originalBytes": 130599,
-    "variants": [
-      {
-        "src": "assets/optimized/havana-03-947ea7fcfca6-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 23164
-      },
-      {
-        "src": "assets/optimized/havana-03-947ea7fcfca6-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 41228
-      },
-      {
-        "src": "assets/optimized/havana-03-947ea7fcfca6-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 60034
-      },
-      {
-        "src": "assets/optimized/havana-03-947ea7fcfca6-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 107550
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/havana-04.jpg": {
-    "originalBytes": 140162,
-    "variants": [
-      {
-        "src": "assets/optimized/havana-04-3ecd74869ec9-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 24738
-      },
-      {
-        "src": "assets/optimized/havana-04-3ecd74869ec9-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 45434
-      },
-      {
-        "src": "assets/optimized/havana-04-3ecd74869ec9-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 66226
-      },
-      {
-        "src": "assets/optimized/havana-04-3ecd74869ec9-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 116556
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/coddy-01.jpg": {
-    "originalBytes": 179677,
-    "variants": [
-      {
-        "src": "assets/optimized/coddy-01-39fc741bfcb4-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 27794
-      },
-      {
-        "src": "assets/optimized/coddy-01-39fc741bfcb4-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 61654
-      },
-      {
-        "src": "assets/optimized/coddy-01-39fc741bfcb4-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 98914
-      },
-      {
-        "src": "assets/optimized/coddy-01-39fc741bfcb4-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 177530
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/coddy-02.jpg": {
-    "originalBytes": 140420,
-    "variants": [
-      {
-        "src": "assets/optimized/coddy-02-51be378cb029-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 23280
-      },
-      {
-        "src": "assets/optimized/coddy-02-51be378cb029-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 47804
-      },
-      {
-        "src": "assets/optimized/coddy-02-51be378cb029-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 69730
-      },
-      {
-        "src": "assets/optimized/coddy-02-51be378cb029-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 121072
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/coddy-03.jpg": {
-    "originalBytes": 142116,
-    "variants": [
-      {
-        "src": "assets/optimized/coddy-03-c963c945be9e-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 23884
-      },
-      {
-        "src": "assets/optimized/coddy-03-c963c945be9e-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 47752
-      },
-      {
-        "src": "assets/optimized/coddy-03-c963c945be9e-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 69972
-      },
-      {
-        "src": "assets/optimized/coddy-03-c963c945be9e-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 122356
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/coddy-04.jpg": {
-    "originalBytes": 127122,
-    "variants": [
-      {
-        "src": "assets/optimized/coddy-04-9327cc3a4255-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 22596
-      },
-      {
-        "src": "assets/optimized/coddy-04-9327cc3a4255-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 41820
-      },
-      {
-        "src": "assets/optimized/coddy-04-9327cc3a4255-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 57968
-      },
-      {
-        "src": "assets/optimized/coddy-04-9327cc3a4255-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 101660
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/coddy-05.jpg": {
-    "originalBytes": 418567,
-    "variants": [
-      {
-        "src": "assets/optimized/coddy-05-18d51b9805c6-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 89990
-      },
-      {
-        "src": "assets/optimized/coddy-05-18d51b9805c6-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 180650
-      },
-      {
-        "src": "assets/optimized/coddy-05-18d51b9805c6-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 280022
-      },
-      {
-        "src": "assets/optimized/coddy-05-18d51b9805c6-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 484348
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/czarus-01.jpg": {
-    "originalBytes": 205014,
-    "variants": [
-      {
-        "src": "assets/optimized/czarus-01-748205bb99fa-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 35782
-      },
-      {
-        "src": "assets/optimized/czarus-01-748205bb99fa-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 71676
-      },
-      {
-        "src": "assets/optimized/czarus-01-748205bb99fa-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 113926
-      },
-      {
-        "src": "assets/optimized/czarus-01-748205bb99fa-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 205830
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/czarus-02.jpg": {
-    "originalBytes": 191917,
-    "variants": [
-      {
-        "src": "assets/optimized/czarus-02-5c1a7c951041-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 36980
-      },
-      {
-        "src": "assets/optimized/czarus-02-5c1a7c951041-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 68976
-      },
-      {
-        "src": "assets/optimized/czarus-02-5c1a7c951041-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 101830
-      },
-      {
-        "src": "assets/optimized/czarus-02-5c1a7c951041-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 178790
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/czarus-03.jpg": {
-    "originalBytes": 190114,
-    "variants": [
-      {
-        "src": "assets/optimized/czarus-03-a6340163b5f5-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 40162
-      },
-      {
-        "src": "assets/optimized/czarus-03-a6340163b5f5-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 70952
-      },
-      {
-        "src": "assets/optimized/czarus-03-a6340163b5f5-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 102012
-      },
-      {
-        "src": "assets/optimized/czarus-03-a6340163b5f5-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 173428
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/czarus-04.jpg": {
-    "originalBytes": 182795,
-    "variants": [
-      {
-        "src": "assets/optimized/czarus-04-da6f86b3981f-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 39718
-      },
-      {
-        "src": "assets/optimized/czarus-04-da6f86b3981f-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 68420
-      },
-      {
-        "src": "assets/optimized/czarus-04-da6f86b3981f-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 97220
-      },
-      {
-        "src": "assets/optimized/czarus-04-da6f86b3981f-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 162680
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/czarus-05.jpg": {
-    "originalBytes": 185420,
-    "variants": [
-      {
-        "src": "assets/optimized/czarus-05-27ba374521a7-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 38876
-      },
-      {
-        "src": "assets/optimized/czarus-05-27ba374521a7-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 69394
-      },
-      {
-        "src": "assets/optimized/czarus-05-27ba374521a7-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 98358
-      },
-      {
-        "src": "assets/optimized/czarus-05-27ba374521a7-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 164966
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/czarus-06.jpg": {
-    "originalBytes": 188125,
-    "variants": [
-      {
-        "src": "assets/optimized/czarus-06-8fb3fdfe761d-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 40760
-      },
-      {
-        "src": "assets/optimized/czarus-06-8fb3fdfe761d-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 73376
-      },
-      {
-        "src": "assets/optimized/czarus-06-8fb3fdfe761d-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 103332
-      },
-      {
-        "src": "assets/optimized/czarus-06-8fb3fdfe761d-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 167432
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/czarus-07.jpg": {
-    "originalBytes": 207782,
-    "variants": [
-      {
-        "src": "assets/optimized/czarus-07-0b8f4cad705b-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 42318
-      },
-      {
-        "src": "assets/optimized/czarus-07-0b8f4cad705b-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 77766
-      },
-      {
-        "src": "assets/optimized/czarus-07-0b8f4cad705b-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 114804
-      },
-      {
-        "src": "assets/optimized/czarus-07-0b8f4cad705b-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 189784
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/czarus-08.jpg": {
-    "originalBytes": 444037,
-    "variants": [
-      {
-        "src": "assets/optimized/czarus-08-29d4aadc2760-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 95342
-      },
-      {
-        "src": "assets/optimized/czarus-08-29d4aadc2760-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 191212
-      },
-      {
-        "src": "assets/optimized/czarus-08-29d4aadc2760-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 297786
-      },
-      {
-        "src": "assets/optimized/czarus-08-29d4aadc2760-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 516386
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/haczi-01.jpg": {
-    "originalBytes": 214745,
-    "variants": [
-      {
-        "src": "assets/optimized/haczi-01-361825ca0806-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 43166
-      },
-      {
-        "src": "assets/optimized/haczi-01-361825ca0806-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 88490
-      },
-      {
-        "src": "assets/optimized/haczi-01-361825ca0806-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 133330
-      },
-      {
-        "src": "assets/optimized/haczi-01-361825ca0806-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 216282
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/haczi-02.jpg": {
-    "originalBytes": 178287,
-    "variants": [
-      {
-        "src": "assets/optimized/haczi-02-ba4c32bde25d-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 34916
-      },
-      {
-        "src": "assets/optimized/haczi-02-ba4c32bde25d-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 66032
-      },
-      {
-        "src": "assets/optimized/haczi-02-ba4c32bde25d-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 98818
-      },
-      {
-        "src": "assets/optimized/haczi-02-ba4c32bde25d-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 164076
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/haczi-03.jpg": {
-    "originalBytes": 197204,
-    "variants": [
-      {
-        "src": "assets/optimized/haczi-03-1dcea0144b7e-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 38190
-      },
-      {
-        "src": "assets/optimized/haczi-03-1dcea0144b7e-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 76410
-      },
-      {
-        "src": "assets/optimized/haczi-03-1dcea0144b7e-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 115390
-      },
-      {
-        "src": "assets/optimized/haczi-03-1dcea0144b7e-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 193750
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/haczi-04.jpg": {
-    "originalBytes": 198786,
-    "variants": [
-      {
-        "src": "assets/optimized/haczi-04-8fdfda3d6b68-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 38924
-      },
-      {
-        "src": "assets/optimized/haczi-04-8fdfda3d6b68-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 78026
-      },
-      {
-        "src": "assets/optimized/haczi-04-8fdfda3d6b68-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 116938
-      },
-      {
-        "src": "assets/optimized/haczi-04-8fdfda3d6b68-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 194132
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/haczi-05.jpg": {
-    "originalBytes": 226030,
-    "variants": [
-      {
-        "src": "assets/optimized/haczi-05-ab8849597332-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 43018
-      },
-      {
-        "src": "assets/optimized/haczi-05-ab8849597332-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 94604
-      },
-      {
-        "src": "assets/optimized/haczi-05-ab8849597332-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 146332
-      },
-      {
-        "src": "assets/optimized/haczi-05-ab8849597332-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 236822
-      }
-    ]
-  },
-  "assets/photos/chihuahua-2026-10-07/haczi-06.jpg": {
-    "originalBytes": 179633,
-    "variants": [
-      {
-        "src": "assets/optimized/haczi-06-57ff22749971-400.webp",
-        "width": 400,
-        "height": 533,
-        "bytes": 34006
-      },
-      {
-        "src": "assets/optimized/haczi-06-57ff22749971-600.webp",
-        "width": 600,
-        "height": 800,
-        "bytes": 66470
-      },
-      {
-        "src": "assets/optimized/haczi-06-57ff22749971-800.webp",
-        "width": 800,
-        "height": 1067,
-        "bytes": 95368
-      },
-      {
-        "src": "assets/optimized/haczi-06-57ff22749971-1200.webp",
-        "width": 1200,
-        "height": 1600,
-        "bytes": 165296
-      }
-    ]
-  },
-  "assets/photos/puppy-haczi-20261007.jpg": {
-    "originalBytes": 314340,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-haczi-20261007-42fe9bf82b34-400.webp",
-        "width": 400,
-        "height": 400,
-        "bytes": 38438
-      },
-      {
-        "src": "assets/optimized/puppy-haczi-20261007-42fe9bf82b34-600.webp",
-        "width": 600,
-        "height": 600,
-        "bytes": 73398
-      },
-      {
-        "src": "assets/optimized/puppy-haczi-20261007-42fe9bf82b34-800.webp",
-        "width": 800,
-        "height": 800,
-        "bytes": 105824
-      },
-      {
-        "src": "assets/optimized/puppy-haczi-20261007-42fe9bf82b34-960.webp",
-        "width": 960,
-        "height": 960,
-        "bytes": 127880
-      }
-    ]
-  },
-  "assets/photos/puppy-czarus-20261007.jpg": {
-    "originalBytes": 218319,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-czarus-20261007-e7e34ec904ae-400.webp",
-        "width": 400,
-        "height": 400,
-        "bytes": 20840
-      },
-      {
-        "src": "assets/optimized/puppy-czarus-20261007-e7e34ec904ae-600.webp",
-        "width": 600,
-        "height": 600,
-        "bytes": 40968
-      },
-      {
-        "src": "assets/optimized/puppy-czarus-20261007-e7e34ec904ae-800.webp",
-        "width": 800,
-        "height": 800,
-        "bytes": 59706
-      },
-      {
-        "src": "assets/optimized/puppy-czarus-20261007-e7e34ec904ae-900.webp",
-        "width": 900,
-        "height": 900,
-        "bytes": 70606
-      }
-    ]
-  },
-  "assets/photos/puppy-coddy-20261007.jpg": {
-    "originalBytes": 157496,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-coddy-20261007-3ca437a2fda8-400.webp",
-        "width": 400,
-        "height": 400,
-        "bytes": 20088
-      },
-      {
-        "src": "assets/optimized/puppy-coddy-20261007-3ca437a2fda8-600.webp",
-        "width": 600,
-        "height": 600,
-        "bytes": 39158
-      },
-      {
-        "src": "assets/optimized/puppy-coddy-20261007-3ca437a2fda8-800.webp",
-        "width": 800,
-        "height": 800,
-        "bytes": 58910
-      },
-      {
-        "src": "assets/optimized/puppy-coddy-20261007-3ca437a2fda8-1040.webp",
-        "width": 1040,
-        "height": 1040,
-        "bytes": 83724
-      }
-    ]
-  },
-  "assets/photos/puppy-havana-20261007.jpg": {
-    "originalBytes": 169293,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-havana-20261007-6e20daa15177-400.webp",
-        "width": 400,
-        "height": 400,
-        "bytes": 19498
-      },
-      {
-        "src": "assets/optimized/puppy-havana-20261007-6e20daa15177-600.webp",
-        "width": 600,
-        "height": 600,
-        "bytes": 36320
-      },
-      {
-        "src": "assets/optimized/puppy-havana-20261007-6e20daa15177-800.webp",
-        "width": 800,
-        "height": 800,
-        "bytes": 53282
-      },
-      {
-        "src": "assets/optimized/puppy-havana-20261007-6e20daa15177-1080.webp",
-        "width": 1080,
-        "height": 1080,
-        "bytes": 80958
-      }
-    ]
-  },
-  "assets/photos/puppy-heidi-20261007.jpg": {
-    "originalBytes": 227846,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-heidi-20261007-cf89a1a34276-400.webp",
-        "width": 400,
-        "height": 400,
-        "bytes": 23516
-      },
-      {
-        "src": "assets/optimized/puppy-heidi-20261007-cf89a1a34276-600.webp",
-        "width": 600,
-        "height": 600,
-        "bytes": 46538
-      },
-      {
-        "src": "assets/optimized/puppy-heidi-20261007-cf89a1a34276-800.webp",
-        "width": 800,
-        "height": 800,
-        "bytes": 69924
-      },
-      {
-        "src": "assets/optimized/puppy-heidi-20261007-cf89a1a34276-900.webp",
-        "width": 900,
-        "height": 900,
-        "bytes": 83034
-      }
-    ]
-  },
-  "assets/photos/puppy-hela-20261007.jpg": {
-    "originalBytes": 197927,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-hela-20261007-5ac94582a49b-400.webp",
-        "width": 400,
-        "height": 400,
-        "bytes": 29234
-      },
-      {
-        "src": "assets/optimized/puppy-hela-20261007-5ac94582a49b-600.webp",
-        "width": 600,
-        "height": 600,
-        "bytes": 55718
-      },
-      {
-        "src": "assets/optimized/puppy-hela-20261007-5ac94582a49b-780.webp",
-        "width": 780,
-        "height": 780,
-        "bytes": 79416
-      }
-    ]
-  },
-  "assets/photos/puppy-hana-20261007.jpg": {
-    "originalBytes": 165218,
-    "variants": [
-      {
-        "src": "assets/optimized/puppy-hana-20261007-bfdca40dda4a-400.webp",
-        "width": 400,
-        "height": 400,
-        "bytes": 33448
-      },
-      {
-        "src": "assets/optimized/puppy-hana-20261007-bfdca40dda4a-600.webp",
-        "width": 600,
-        "height": 600,
-        "bytes": 65696
-      },
-      {
-        "src": "assets/optimized/puppy-hana-20261007-bfdca40dda4a-800.webp",
-        "width": 800,
-        "height": 800,
-        "bytes": 94294
-      },
-      {
-        "src": "assets/optimized/puppy-hana-20261007-bfdca40dda4a-900.webp",
-        "width": 900,
-        "height": 900,
-        "bytes": 105410
       }
     ]
   }
