@@ -8535,5 +8535,63 @@
         "bytes": 79312
       }
     ]
+  },
+  "assets/photos/puppy-haczi-20261217.jpg": {
+    "originalBytes": 224304,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-haczi-20261217-a519b29c44e5-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 22980
+      },
+      {
+        "src": "assets/optimized/puppy-haczi-20261217-a519b29c44e5-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 39244
+      },
+      {
+        "src": "assets/optimized/puppy-haczi-20261217-a519b29c44e5-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 57716
+      },
+      {
+        "src": "assets/optimized/puppy-haczi-20261217-a519b29c44e5-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 100106
+      }
+    ]
+  },
+  "assets/photos/puppy-fionka-20261217.jpg": {
+    "originalBytes": 215848,
+    "variants": [
+      {
+        "src": "assets/optimized/puppy-fionka-20261217-23f9af05c16b-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 20982
+      },
+      {
+        "src": "assets/optimized/puppy-fionka-20261217-23f9af05c16b-600.webp",
+        "width": 600,
+        "height": 800,
+        "bytes": 37580
+      },
+      {
+        "src": "assets/optimized/puppy-fionka-20261217-23f9af05c16b-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 53082
+      },
+      {
+        "src": "assets/optimized/puppy-fionka-20261217-23f9af05c16b-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 90872
+      }
+    ]
   }
 }
